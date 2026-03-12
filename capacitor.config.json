@@ -1,0 +1,6 @@
+{
+  "appId": "com.vilauniao.app",
+  "appName": "projeto-igreja",
+  "webDir": "www", 
+  "bundledWebRuntime": false
+}

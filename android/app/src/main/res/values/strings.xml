@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">projeto-igreja</string>
+    <string name="title_activity_main">projeto-igreja</string>
+    <string name="package_name">com.vilauniao.app</string>
+    <string name="custom_url_scheme">com.vilauniao.app</string>
+</resources>
