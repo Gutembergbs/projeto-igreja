@@ -1,7 +1,8 @@
 @echo off
-:: Ajuste o caminho abaixo se o seu Android Studio estiver em outro lugar
-set JAVA_HOME=C:\Program Files\Android\Android Studio\jbr
-set PATH=%JAVA_HOME%\bin;%PATH%
+:: FORÇAR O CAMINHO DO JAVA (Ajuste se sua pasta do Android Studio for diferente)
+set "JAVA_HOME=C:\Program Files\Android\Android Studio\jbr"
+set "PATH=%JAVA_HOME%\bin;%PATH%"
+
 set /p versao="Digite o numero da versao (ex: 1.0.1): "
 set /p mensagem="O que mudou nessa versao? "
 
@@ -12,7 +13,8 @@ call npx cap copy
 echo.
 echo [2/4] Gerando APK de Release...
 cd android
-call gradlew assembleDebug
+:: Usamos o gradlew.bat aqui dentro da pasta android
+call gradlew.bat assembleRelease
 cd ..
 
 echo.
@@ -23,6 +25,5 @@ git push origin main
 
 echo.
 echo [4/4] Processo concluido! 
-echo O APK foi gerado em: android\app\build\outputs\apk\release\app-release.apk
 echo.
 pause
